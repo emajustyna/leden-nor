@@ -1,0 +1,26 @@
+body{
+    color: blue;
+    text-align: center;
+}
+.wrap {
+    color: blueviolet;
+}
+.href{
+    color: green;
+    text-align: left;
+}
+.ahoj{
+    color: brown;
+    text-align: left;
+}
+.card{
+   color: black;
+   text-align: left;
+}
+.cau{
+    background-color: aquamarine;
+    height: auto;
+    border-radius: 15px;
+    margin: 15px;
+    padding: 15px;
+}
